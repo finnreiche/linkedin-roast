@@ -1,0 +1,19 @@
+{
+  "name": "linkedin-roast",
+  "owner": {
+    "name": "Finn Reiche",
+    "email": "Finn.reiche@scaleyour.ai"
+  },
+  "metadata": {
+    "description": "Roast any LinkedIn profile - sharp, evidence-based, funny - then fix it. By scaleyour.ai",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-roast",
+      "source": "./plugins/linkedin-roast",
+      "description": "Roast a LinkedIn profile and its posts on real evidence, then turn the roast into concrete fixes.",
+      "version": "0.1.0"
+    }
+  ]
+}

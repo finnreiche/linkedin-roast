@@ -1,0 +1,11 @@
+{
+  "name": "linkedin-roast",
+  "description": "Roast a LinkedIn profile on real evidence, autopsy its posts, then turn the roast into concrete fixes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Finn Reiche",
+    "email": "Finn.reiche@scaleyour.ai"
+  },
+  "homepage": "https://www.scaleyour.ai",
+  "keywords": ["linkedin", "roast", "profile", "audit", "personal-branding", "scaleyour.ai"]
+}
